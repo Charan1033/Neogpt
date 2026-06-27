@@ -1,0 +1,295 @@
+2026-06-27 09:53:28 | INFO     | utils.logger:get_logger:96 | Logger initialized for: api.chat
+2026-06-27 09:53:28 | INFO     | utils.logger:get_logger:96 | Logger initialized for: backend.main
+2026-06-27 09:54:08 | INFO     | utils.logger:get_logger:96 | Logger initialized for: api.chat
+2026-06-27 09:54:08 | INFO     | utils.logger:get_logger:96 | Logger initialized for: backend.main
+2026-06-27 09:54:08 | INFO     | backend.main:lifespan:29 | Starting NeoGPT API server...
+2026-06-27 09:54:08 | INFO     | database.connection:initialize:63 | Initializing database connection
+2026-06-27 09:54:09 | INFO     | database.connection:initialize:84 | Database initialized successfully
+2026-06-27 09:54:09 | INFO     | backend.main:lifespan:32 | Database initialized
+2026-06-27 09:54:13 | ERROR    | database.connection:health_check:179 | Database health check failed: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1')
+2026-06-27 09:54:19 | ERROR    | database.connection:health_check:179 | Database health check failed: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1')
+2026-06-27 09:54:46 | INFO     | backend.main:lifespan:42 | Shutting down NeoGPT API server...
+2026-06-27 09:54:46 | INFO     | database.connection:close:92 | Database connection closed
+2026-06-27 09:54:55 | INFO     | utils.logger:get_logger:96 | Logger initialized for: api.chat
+2026-06-27 09:54:55 | INFO     | utils.logger:get_logger:96 | Logger initialized for: backend.main
+2026-06-27 09:54:55 | INFO     | backend.main:lifespan:29 | Starting NeoGPT API server...
+2026-06-27 09:54:55 | INFO     | database.connection:initialize:63 | Initializing database connection
+2026-06-27 09:54:55 | INFO     | database.connection:initialize:84 | Database initialized successfully
+2026-06-27 09:54:55 | INFO     | backend.main:lifespan:32 | Database initialized
+2026-06-27 09:55:00 | ERROR    | database.connection:health_check:179 | Database health check failed: name 'text' is not defined
+2026-06-27 09:55:26 | INFO     | backend.main:lifespan:42 | Shutting down NeoGPT API server...
+2026-06-27 09:55:26 | INFO     | database.connection:close:92 | Database connection closed
+2026-06-27 09:55:32 | INFO     | utils.logger:get_logger:96 | Logger initialized for: api.chat
+2026-06-27 09:55:32 | INFO     | utils.logger:get_logger:96 | Logger initialized for: backend.main
+2026-06-27 09:55:32 | INFO     | backend.main:lifespan:29 | Starting NeoGPT API server...
+2026-06-27 09:55:32 | INFO     | database.connection:initialize:63 | Initializing database connection
+2026-06-27 09:55:32 | INFO     | database.connection:initialize:84 | Database initialized successfully
+2026-06-27 09:55:32 | INFO     | backend.main:lifespan:32 | Database initialized
+2026-06-27 09:55:42 | INFO     | search.engine:_init_providers:68 | Initialized search providers: ['google', 'duckduckgo', 'bing']
+2026-06-27 09:55:42 | WARNING  | search.providers:search:111 | Google API key or CSE ID not configured
+2026-06-27 09:55:42 | INFO     | search.providers:_fallback_search:166 | Using fallback search for: artificial intelligence news
+2026-06-27 09:55:42 | INFO     | utils.logger:get_logger:96 | Logger initialized for: search.engine.SearchEngine
+2026-06-27 09:55:42 | INFO     | search.engine:search:171 | Search completed: 'artificial intelligence news' -> 0 results
+2026-06-27 09:55:47 | WARNING  | search.providers:search:111 | Google API key or CSE ID not configured
+2026-06-27 09:55:47 | INFO     | search.providers:_fallback_search:166 | Using fallback search for: Hello, how are you?
+2026-06-27 09:55:47 | INFO     | search.engine:search:171 | Search completed: 'Hello, how are you?' -> 0 results
+2026-06-27 09:55:47 | ERROR    | backend.main:global_exception_handler:101 | Unhandled exception: 1 validation error for MessageResponse
+metadata
+  Input should be a valid dictionary [type=dict_type, input_value=MetaData(), input_type=MetaData]
+    For further information visit https://errors.pydantic.dev/2.13/v/dict_type
+2026-06-27 09:57:10 | INFO     | backend.main:lifespan:42 | Shutting down NeoGPT API server...
+2026-06-27 09:57:10 | INFO     | database.connection:close:92 | Database connection closed
+2026-06-27 09:57:16 | INFO     | utils.logger:get_logger:96 | Logger initialized for: api.chat
+2026-06-27 09:57:16 | INFO     | utils.logger:get_logger:96 | Logger initialized for: backend.main
+2026-06-27 09:57:16 | INFO     | backend.main:lifespan:29 | Starting NeoGPT API server...
+2026-06-27 09:57:16 | INFO     | database.connection:initialize:63 | Initializing database connection
+2026-06-27 09:57:16 | INFO     | database.connection:initialize:84 | Database initialized successfully
+2026-06-27 09:57:16 | INFO     | backend.main:lifespan:32 | Database initialized
+2026-06-27 09:57:16 | INFO     | search.engine:_init_providers:68 | Initialized search providers: ['google', 'duckduckgo', 'bing']
+2026-06-27 09:57:16 | WARNING  | search.providers:search:111 | Google API key or CSE ID not configured
+2026-06-27 09:57:16 | INFO     | search.providers:_fallback_search:166 | Using fallback search for: Hello!
+2026-06-27 09:57:16 | INFO     | utils.logger:get_logger:96 | Logger initialized for: search.engine.SearchEngine
+2026-06-27 09:57:16 | INFO     | search.engine:search:171 | Search completed: 'Hello!' -> 0 results
+2026-06-27 10:00:43 | WARNING  | search.providers:search:111 | Google API key or CSE ID not configured
+2026-06-27 10:00:43 | INFO     | search.providers:_fallback_search:166 | Using fallback search for: What is artificial intelligence?
+2026-06-27 10:00:43 | INFO     | search.engine:search:171 | Search completed: 'What is artificial intelligence?' -> 0 results
+2026-06-27 10:00:54 | WARNING  | search.providers:search:111 | Google API key or CSE ID not configured
+2026-06-27 10:00:54 | INFO     | search.providers:_fallback_search:166 | Using fallback search for: latest AI news
+2026-06-27 10:00:54 | INFO     | search.engine:search:171 | Search completed: 'latest AI news' -> 0 results
+2026-06-27 10:09:25 | INFO     | backend.main:lifespan:42 | Shutting down NeoGPT API server...
+2026-06-27 10:09:25 | INFO     | database.connection:close:92 | Database connection closed
+2026-06-27 10:09:31 | INFO     | utils.logger:get_logger:96 | Logger initialized for: api.chat
+2026-06-27 10:09:31 | INFO     | utils.logger:get_logger:96 | Logger initialized for: backend.main
+2026-06-27 10:09:31 | INFO     | backend.main:lifespan:29 | Starting NeoGPT API server...
+2026-06-27 10:09:31 | INFO     | database.connection:initialize:63 | Initializing database connection
+2026-06-27 10:09:31 | INFO     | database.connection:initialize:84 | Database initialized successfully
+2026-06-27 10:09:31 | INFO     | backend.main:lifespan:32 | Database initialized
+2026-06-27 10:09:37 | INFO     | search.engine:_init_providers:68 | Initialized search providers: ['google', 'duckduckgo', 'bing']
+2026-06-27 10:09:37 | WARNING  | search.providers:search:111 | Google API key or CSE ID not configured
+2026-06-27 10:09:37 | INFO     | search.providers:_fallback_search:166 | Using fallback search for: latest AI news
+2026-06-27 10:09:37 | INFO     | utils.logger:get_logger:96 | Logger initialized for: search.engine.SearchEngine
+2026-06-27 10:09:37 | INFO     | search.engine:search:171 | Search completed: 'latest AI news' -> 0 results
+2026-06-27 10:10:42 | INFO     | backend.main:lifespan:42 | Shutting down NeoGPT API server...
+2026-06-27 10:10:42 | INFO     | database.connection:close:92 | Database connection closed
+2026-06-27 10:10:48 | INFO     | utils.logger:get_logger:96 | Logger initialized for: api.chat
+2026-06-27 10:10:48 | INFO     | utils.logger:get_logger:96 | Logger initialized for: backend.main
+2026-06-27 10:10:48 | INFO     | backend.main:lifespan:29 | Starting NeoGPT API server...
+2026-06-27 10:10:48 | INFO     | database.connection:initialize:63 | Initializing database connection
+2026-06-27 10:10:48 | INFO     | database.connection:initialize:84 | Database initialized successfully
+2026-06-27 10:10:48 | INFO     | backend.main:lifespan:32 | Database initialized
+2026-06-27 10:10:53 | INFO     | search.engine:_init_providers:68 | Initialized search providers: ['google', 'duckduckgo', 'bing']
+2026-06-27 10:10:53 | ERROR    | search.providers:search:157 | Google search failed: Client error '403 Forbidden' for url 'https://www.googleapis.com/customsearch/v1?key=AIzaSyDwb9NS1h7lSMLJ6Za4ebWbpE8Tya6uNOA&cx=e70ed52166c284b4b&q=latest+AI+news&num=5&hl=en&safe=active'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-27 10:10:53 | INFO     | search.providers:_fallback_search:166 | Using fallback search for: latest AI news
+2026-06-27 10:10:53 | INFO     | utils.logger:get_logger:96 | Logger initialized for: search.engine.SearchEngine
+2026-06-27 10:10:53 | INFO     | search.engine:search:171 | Search completed: 'latest AI news' -> 0 results
+2026-06-27 10:21:14 | INFO     | backend.main:lifespan:42 | Shutting down NeoGPT API server...
+2026-06-27 10:21:14 | INFO     | database.connection:close:92 | Database connection closed
+2026-06-27 10:21:20 | INFO     | utils.logger:get_logger:96 | Logger initialized for: api.chat
+2026-06-27 10:21:20 | INFO     | utils.logger:get_logger:96 | Logger initialized for: backend.main
+2026-06-27 10:21:20 | INFO     | backend.main:lifespan:29 | Starting NeoGPT API server...
+2026-06-27 10:21:20 | INFO     | database.connection:initialize:63 | Initializing database connection
+2026-06-27 10:21:20 | INFO     | database.connection:initialize:84 | Database initialized successfully
+2026-06-27 10:21:20 | INFO     | backend.main:lifespan:32 | Database initialized
+2026-06-27 10:21:20 | INFO     | search.engine:_init_providers:68 | Initialized search providers: ['google', 'duckduckgo', 'bing']
+2026-06-27 10:21:20 | ERROR    | search.providers:search:231 | DuckDuckGo search failed: Redirect response '302 Moved Temporarily' for url 'https://duckduckgo.com/html/?q=latest+AI+news&kl=wt-wt&safe=on'
+Redirect location: 'https://html.duckduckgo.com/html/?q=latest+AI+news&kl=wt-wt&safe=on'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/302
+2026-06-27 10:21:20 | INFO     | utils.logger:get_logger:96 | Logger initialized for: search.engine.SearchEngine
+2026-06-27 10:21:20 | INFO     | search.engine:search:171 | Search completed: 'latest AI news' -> 0 results
+2026-06-27 10:21:49 | INFO     | backend.main:lifespan:42 | Shutting down NeoGPT API server...
+2026-06-27 10:21:49 | INFO     | database.connection:close:92 | Database connection closed
+2026-06-27 10:21:55 | INFO     | utils.logger:get_logger:96 | Logger initialized for: api.chat
+2026-06-27 10:21:55 | INFO     | utils.logger:get_logger:96 | Logger initialized for: backend.main
+2026-06-27 10:21:55 | INFO     | backend.main:lifespan:29 | Starting NeoGPT API server...
+2026-06-27 10:21:55 | INFO     | database.connection:initialize:63 | Initializing database connection
+2026-06-27 10:21:55 | INFO     | database.connection:initialize:84 | Database initialized successfully
+2026-06-27 10:21:55 | INFO     | backend.main:lifespan:32 | Database initialized
+2026-06-27 10:21:56 | INFO     | search.engine:_init_providers:68 | Initialized search providers: ['google', 'duckduckgo', 'bing']
+2026-06-27 10:21:57 | INFO     | utils.logger:get_logger:96 | Logger initialized for: search.engine.SearchEngine
+2026-06-27 10:21:57 | INFO     | search.engine:search:171 | Search completed: 'latest AI news' -> 0 results
+2026-06-27 10:24:09 | INFO     | backend.main:lifespan:42 | Shutting down NeoGPT API server...
+2026-06-27 10:24:09 | INFO     | database.connection:close:92 | Database connection closed
+2026-06-27 10:24:15 | INFO     | utils.logger:get_logger:96 | Logger initialized for: api.chat
+2026-06-27 10:24:15 | INFO     | utils.logger:get_logger:96 | Logger initialized for: backend.main
+2026-06-27 10:24:15 | INFO     | backend.main:lifespan:29 | Starting NeoGPT API server...
+2026-06-27 10:24:15 | INFO     | database.connection:initialize:63 | Initializing database connection
+2026-06-27 10:24:15 | INFO     | database.connection:initialize:84 | Database initialized successfully
+2026-06-27 10:24:15 | INFO     | backend.main:lifespan:32 | Database initialized
+2026-06-27 10:24:16 | INFO     | search.engine:_init_providers:68 | Initialized search providers: ['google', 'duckduckgo', 'bing']
+2026-06-27 10:24:16 | INFO     | utils.logger:get_logger:96 | Logger initialized for: search.engine.SearchEngine
+2026-06-27 10:24:16 | INFO     | search.engine:search:171 | Search completed: 'artificial intelligence' -> 5 results
+2026-06-27 10:24:25 | INFO     | search.engine:search:171 | Search completed: 'What is artificial intelligence? Give me a brief explanation.' -> 0 results
+2026-06-27 10:25:07 | INFO     | search.engine:search:171 | Search completed: 'What is artificial intelligence? Give me a brief explanation.' -> 0 results
+2026-06-27 10:26:00 | INFO     | search.engine:search:171 | Search completed: 'Tell me about AI' -> 0 results
+2026-06-27 10:26:14 | INFO     | search.engine:search:171 | Search completed: 'What is Python?' -> 5 results
+2026-06-27 10:26:14 | INFO     | utils.logger:get_logger:96 | Logger initialized for: embeddings.generator.EmbeddingGenerator
+2026-06-27 10:26:14 | INFO     | embeddings.generator:initialize:73 | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-06-27 10:26:18 | INFO     | embeddings.generator:initialize:84 | Embedding model loaded: sentence-transformers/all-MiniLM-L6-v2, dimension: 384, device: cpu
+2026-06-27 10:26:18 | INFO     | utils.logger:get_logger:96 | Logger initialized for: tokenizer.bpe_tokenizer.BPETokenizer
+2026-06-27 10:26:18 | INFO     | tokenizer.bpe_tokenizer:_init_encoder:120 | Initialized tiktoken encoder: cl100k_base
+2026-06-27 10:26:18 | INFO     | embeddings.vector_store:_init_index:83 | Initialized FAISS index: FlatIP, dimension=384
+2026-06-27 10:26:18 | WARNING  | embeddings.vector_store:load:390 | No saved index found at data/vectors/index
+2026-06-27 10:28:51 | INFO     | backend.main:lifespan:42 | Shutting down NeoGPT API server...
+2026-06-27 10:28:51 | INFO     | database.connection:close:92 | Database connection closed
+2026-06-27 10:28:56 | INFO     | utils.logger:get_logger:96 | Logger initialized for: api.chat
+2026-06-27 10:28:56 | INFO     | utils.logger:get_logger:96 | Logger initialized for: backend.main
+2026-06-27 10:28:56 | INFO     | backend.main:lifespan:29 | Starting NeoGPT API server...
+2026-06-27 10:28:56 | INFO     | database.connection:initialize:63 | Initializing database connection
+2026-06-27 10:28:56 | INFO     | database.connection:initialize:84 | Database initialized successfully
+2026-06-27 10:28:56 | INFO     | backend.main:lifespan:32 | Database initialized
+2026-06-27 10:29:01 | INFO     | search.engine:_init_providers:68 | Initialized search providers: ['google', 'duckduckgo', 'bing']
+2026-06-27 10:29:01 | INFO     | utils.logger:get_logger:96 | Logger initialized for: search.engine.SearchEngine
+2026-06-27 10:29:01 | INFO     | search.engine:search:171 | Search completed: 'Python programming language' -> 5 results
+2026-06-27 10:29:11 | INFO     | search.engine:search:171 | Search completed: 'What is Python programming language?' -> 5 results
+2026-06-27 10:29:12 | INFO     | utils.logger:get_logger:96 | Logger initialized for: embeddings.generator.EmbeddingGenerator
+2026-06-27 10:29:12 | INFO     | embeddings.generator:initialize:73 | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-06-27 10:29:13 | INFO     | embeddings.generator:initialize:84 | Embedding model loaded: sentence-transformers/all-MiniLM-L6-v2, dimension: 384, device: cpu
+2026-06-27 10:29:13 | INFO     | utils.logger:get_logger:96 | Logger initialized for: tokenizer.bpe_tokenizer.BPETokenizer
+2026-06-27 10:29:13 | INFO     | tokenizer.bpe_tokenizer:_init_encoder:120 | Initialized tiktoken encoder: cl100k_base
+2026-06-27 10:29:13 | INFO     | embeddings.vector_store:_init_index:83 | Initialized FAISS index: FlatIP, dimension=384
+2026-06-27 10:29:13 | WARNING  | embeddings.vector_store:load:390 | No saved index found at data/vectors/index
+2026-06-27 10:31:59 | INFO     | search.engine:search:171 | Search completed: 'latest AI news' -> 0 results
+2026-06-27 10:32:09 | INFO     | search.engine:search:171 | Search completed: 'Python programming language history' -> 0 results
+2026-06-27 10:32:50 | INFO     | backend.main:lifespan:42 | Shutting down NeoGPT API server...
+2026-06-27 10:32:50 | INFO     | database.connection:close:92 | Database connection closed
+2026-06-27 10:32:56 | INFO     | utils.logger:get_logger:96 | Logger initialized for: api.chat
+2026-06-27 10:32:56 | INFO     | utils.logger:get_logger:96 | Logger initialized for: backend.main
+2026-06-27 10:32:56 | INFO     | backend.main:lifespan:29 | Starting NeoGPT API server...
+2026-06-27 10:32:56 | INFO     | database.connection:initialize:63 | Initializing database connection
+2026-06-27 10:32:56 | INFO     | database.connection:initialize:84 | Database initialized successfully
+2026-06-27 10:32:56 | INFO     | backend.main:lifespan:32 | Database initialized
+2026-06-27 10:33:01 | INFO     | search.engine:_init_providers:68 | Initialized search providers: ['google', 'duckduckgo', 'bing']
+2026-06-27 10:33:01 | INFO     | utils.logger:get_logger:96 | Logger initialized for: search.engine.SearchEngine
+2026-06-27 10:33:01 | INFO     | search.engine:search:171 | Search completed: 'Python programming language' -> 3 results
+2026-06-27 10:33:06 | INFO     | search.engine:search:171 | Search completed: 'What is Python programming language?' -> 5 results
+2026-06-27 10:33:07 | INFO     | utils.logger:get_logger:96 | Logger initialized for: embeddings.generator.EmbeddingGenerator
+2026-06-27 10:33:07 | INFO     | embeddings.generator:initialize:73 | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-06-27 10:33:08 | INFO     | embeddings.generator:initialize:84 | Embedding model loaded: sentence-transformers/all-MiniLM-L6-v2, dimension: 384, device: cpu
+2026-06-27 10:33:08 | INFO     | utils.logger:get_logger:96 | Logger initialized for: tokenizer.bpe_tokenizer.BPETokenizer
+2026-06-27 10:33:08 | INFO     | tokenizer.bpe_tokenizer:_init_encoder:120 | Initialized tiktoken encoder: cl100k_base
+2026-06-27 10:33:08 | INFO     | embeddings.vector_store:_init_index:83 | Initialized FAISS index: FlatIP, dimension=384
+2026-06-27 10:33:08 | WARNING  | embeddings.vector_store:load:390 | No saved index found at data/vectors/index
+2026-06-27 10:34:10 | INFO     | backend.main:lifespan:42 | Shutting down NeoGPT API server...
+2026-06-27 10:34:10 | INFO     | database.connection:close:92 | Database connection closed
+2026-06-27 10:34:15 | INFO     | utils.logger:get_logger:96 | Logger initialized for: api.chat
+2026-06-27 10:34:15 | INFO     | utils.logger:get_logger:96 | Logger initialized for: backend.main
+2026-06-27 10:34:15 | INFO     | backend.main:lifespan:29 | Starting NeoGPT API server...
+2026-06-27 10:34:15 | INFO     | database.connection:initialize:63 | Initializing database connection
+2026-06-27 10:34:15 | INFO     | database.connection:initialize:84 | Database initialized successfully
+2026-06-27 10:34:15 | INFO     | backend.main:lifespan:32 | Database initialized
+2026-06-27 10:34:16 | INFO     | search.engine:_init_providers:68 | Initialized search providers: ['google', 'duckduckgo', 'bing']
+2026-06-27 10:34:16 | INFO     | utils.logger:get_logger:96 | Logger initialized for: search.engine.SearchEngine
+2026-06-27 10:34:16 | INFO     | search.engine:search:171 | Search completed: 'What is Python programming language?' -> 5 results
+2026-06-27 10:34:16 | INFO     | utils.logger:get_logger:96 | Logger initialized for: embeddings.generator.EmbeddingGenerator
+2026-06-27 10:34:16 | INFO     | embeddings.generator:initialize:73 | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-06-27 10:34:17 | INFO     | embeddings.generator:initialize:84 | Embedding model loaded: sentence-transformers/all-MiniLM-L6-v2, dimension: 384, device: cpu
+2026-06-27 10:34:18 | INFO     | utils.logger:get_logger:96 | Logger initialized for: tokenizer.bpe_tokenizer.BPETokenizer
+2026-06-27 10:34:18 | INFO     | tokenizer.bpe_tokenizer:_init_encoder:120 | Initialized tiktoken encoder: cl100k_base
+2026-06-27 10:34:18 | INFO     | embeddings.vector_store:_init_index:83 | Initialized FAISS index: FlatIP, dimension=384
+2026-06-27 10:34:18 | WARNING  | embeddings.vector_store:load:390 | No saved index found at data/vectors/index
+2026-06-27 10:42:58 | INFO     | backend.main:lifespan:42 | Shutting down NeoGPT API server...
+2026-06-27 10:42:58 | INFO     | database.connection:close:92 | Database connection closed
+2026-06-27 10:43:04 | INFO     | utils.logger:get_logger:96 | Logger initialized for: api.chat
+2026-06-27 10:43:04 | INFO     | utils.logger:get_logger:96 | Logger initialized for: backend.main
+2026-06-27 10:43:04 | INFO     | backend.main:lifespan:29 | Starting NeoGPT API server...
+2026-06-27 10:43:04 | INFO     | database.connection:initialize:63 | Initializing database connection
+2026-06-27 10:43:04 | INFO     | database.connection:initialize:84 | Database initialized successfully
+2026-06-27 10:43:04 | INFO     | backend.main:lifespan:32 | Database initialized
+2026-06-27 10:43:05 | INFO     | search.engine:_init_providers:68 | Initialized search providers: ['google', 'duckduckgo', 'bing']
+2026-06-27 10:43:06 | INFO     | utils.logger:get_logger:96 | Logger initialized for: search.engine.SearchEngine
+2026-06-27 10:43:06 | INFO     | search.engine:search:171 | Search completed: 'What is Python programming language?' -> 5 results
+2026-06-27 10:43:06 | INFO     | utils.logger:get_logger:96 | Logger initialized for: embeddings.generator.EmbeddingGenerator
+2026-06-27 10:43:06 | INFO     | embeddings.generator:initialize:73 | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-06-27 10:43:08 | INFO     | embeddings.generator:initialize:84 | Embedding model loaded: sentence-transformers/all-MiniLM-L6-v2, dimension: 384, device: cpu
+2026-06-27 10:43:08 | INFO     | utils.logger:get_logger:96 | Logger initialized for: tokenizer.bpe_tokenizer.BPETokenizer
+2026-06-27 10:43:08 | INFO     | tokenizer.bpe_tokenizer:_init_encoder:120 | Initialized tiktoken encoder: cl100k_base
+2026-06-27 10:43:08 | INFO     | embeddings.vector_store:_init_index:83 | Initialized FAISS index: FlatIP, dimension=384
+2026-06-27 10:43:08 | WARNING  | embeddings.vector_store:load:390 | No saved index found at data/vectors/index
+2026-06-27 10:43:08 | WARNING  | api.chat:generate_response:93 | RAG retrieval failed: string indices must be integers, not 'str'
+2026-06-27 10:48:13 | INFO     | search.engine:search:171 | Search completed: 'What is machine learning?' -> 5 results
+2026-06-27 10:48:14 | INFO     | tokenizer.bpe_tokenizer:_init_encoder:120 | Initialized tiktoken encoder: cl100k_base
+2026-06-27 10:48:14 | WARNING  | api.chat:generate_response:93 | RAG retrieval failed: string indices must be integers, not 'str'
+2026-06-27 10:53:48 | ERROR    | backend.main:global_exception_handler:101 | Unhandled exception: BaseRepository.get_by_id() missing 1 required positional argument: 'id'
+2026-06-27 10:54:08 | ERROR    | backend.main:global_exception_handler:101 | Unhandled exception: BaseRepository.get_by_id() missing 1 required positional argument: 'id'
+2026-06-27 10:54:13 | ERROR    | backend.main:global_exception_handler:101 | Unhandled exception: BaseRepository.get_by_id() missing 1 required positional argument: 'id'
+2026-06-27 10:55:16 | INFO     | backend.main:lifespan:42 | Shutting down NeoGPT API server...
+2026-06-27 10:55:16 | INFO     | database.connection:close:92 | Database connection closed
+2026-06-27 10:55:23 | INFO     | utils.logger:get_logger:96 | Logger initialized for: api.chat
+2026-06-27 10:55:23 | INFO     | utils.logger:get_logger:96 | Logger initialized for: __main__
+2026-06-27 10:55:23 | INFO     | utils.logger:get_logger:96 | Logger initialized for: backend.main
+2026-06-27 10:55:23 | INFO     | backend.main:lifespan:29 | Starting NeoGPT API server...
+2026-06-27 10:55:23 | INFO     | database.connection:initialize:63 | Initializing database connection
+2026-06-27 10:55:23 | INFO     | database.connection:initialize:84 | Database initialized successfully
+2026-06-27 10:55:23 | INFO     | backend.main:lifespan:32 | Database initialized
+2026-06-27 10:55:28 | INFO     | search.engine:_init_providers:68 | Initialized search providers: ['google', 'duckduckgo', 'bing']
+2026-06-27 10:55:28 | INFO     | utils.logger:get_logger:96 | Logger initialized for: search.engine.SearchEngine
+2026-06-27 10:55:28 | INFO     | search.engine:search:171 | Search completed: 'What is Python?' -> 1 results
+2026-06-27 10:55:28 | INFO     | utils.logger:get_logger:96 | Logger initialized for: embeddings.generator.EmbeddingGenerator
+2026-06-27 10:55:28 | INFO     | embeddings.generator:initialize:73 | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-06-27 10:55:29 | INFO     | embeddings.generator:initialize:84 | Embedding model loaded: sentence-transformers/all-MiniLM-L6-v2, dimension: 384, device: cpu
+2026-06-27 10:55:30 | INFO     | utils.logger:get_logger:96 | Logger initialized for: tokenizer.bpe_tokenizer.BPETokenizer
+2026-06-27 10:55:30 | INFO     | tokenizer.bpe_tokenizer:_init_encoder:120 | Initialized tiktoken encoder: cl100k_base
+2026-06-27 10:55:30 | INFO     | embeddings.vector_store:_init_index:83 | Initialized FAISS index: FlatIP, dimension=384
+2026-06-27 10:55:30 | WARNING  | embeddings.vector_store:load:390 | No saved index found at data/vectors/index
+2026-06-27 10:55:30 | WARNING  | api.chat:generate_response:93 | RAG retrieval failed: string indices must be integers, not 'str'
+2026-06-27 10:55:37 | INFO     | tokenizer.bpe_tokenizer:_init_encoder:120 | Initialized tiktoken encoder: cl100k_base
+2026-06-27 10:55:37 | WARNING  | api.chat:generate_response:93 | RAG retrieval failed: string indices must be integers, not 'str'
+2026-06-27 10:57:08 | INFO     | utils.logger:get_logger:96 | Logger initialized for: api.chat
+2026-06-27 10:57:08 | INFO     | utils.logger:get_logger:96 | Logger initialized for: __main__
+2026-06-27 10:57:08 | INFO     | utils.logger:get_logger:96 | Logger initialized for: backend.main
+2026-06-27 10:57:08 | INFO     | backend.main:lifespan:29 | Starting NeoGPT API server...
+2026-06-27 10:57:08 | INFO     | database.connection:initialize:63 | Initializing database connection
+2026-06-27 10:57:08 | INFO     | database.connection:initialize:84 | Database initialized successfully
+2026-06-27 10:57:08 | INFO     | backend.main:lifespan:32 | Database initialized
+2026-06-27 10:57:08 | INFO     | backend.main:lifespan:42 | Shutting down NeoGPT API server...
+2026-06-27 10:57:08 | INFO     | database.connection:close:92 | Database connection closed
+2026-06-27 10:57:20 | INFO     | utils.logger:get_logger:96 | Logger initialized for: api.chat
+2026-06-27 10:57:20 | INFO     | utils.logger:get_logger:96 | Logger initialized for: __main__
+2026-06-27 10:57:20 | INFO     | utils.logger:get_logger:96 | Logger initialized for: backend.main
+2026-06-27 10:57:20 | INFO     | backend.main:lifespan:29 | Starting NeoGPT API server...
+2026-06-27 10:57:20 | INFO     | database.connection:initialize:63 | Initializing database connection
+2026-06-27 10:57:20 | INFO     | database.connection:initialize:84 | Database initialized successfully
+2026-06-27 10:57:20 | INFO     | backend.main:lifespan:32 | Database initialized
+2026-06-27 10:57:20 | INFO     | backend.main:lifespan:42 | Shutting down NeoGPT API server...
+2026-06-27 10:57:20 | INFO     | database.connection:close:92 | Database connection closed
+2026-06-27 10:57:44 | INFO     | utils.logger:get_logger:96 | Logger initialized for: api.chat
+2026-06-27 10:57:44 | INFO     | utils.logger:get_logger:96 | Logger initialized for: __main__
+2026-06-27 10:57:44 | INFO     | utils.logger:get_logger:96 | Logger initialized for: backend.main
+2026-06-27 10:57:44 | INFO     | backend.main:lifespan:29 | Starting NeoGPT API server...
+2026-06-27 10:57:44 | INFO     | database.connection:initialize:63 | Initializing database connection
+2026-06-27 10:57:44 | INFO     | database.connection:initialize:84 | Database initialized successfully
+2026-06-27 10:57:44 | INFO     | backend.main:lifespan:32 | Database initialized
+2026-06-27 10:57:44 | INFO     | backend.main:lifespan:42 | Shutting down NeoGPT API server...
+2026-06-27 10:57:44 | INFO     | database.connection:close:92 | Database connection closed
+2026-06-27 10:58:01 | INFO     | search.engine:search:171 | Search completed: 'What is Python programming?' -> 5 results
+2026-06-27 10:58:02 | INFO     | tokenizer.bpe_tokenizer:_init_encoder:120 | Initialized tiktoken encoder: cl100k_base
+2026-06-27 10:58:02 | WARNING  | api.chat:generate_response:93 | RAG retrieval failed: string indices must be integers, not 'str'
+2026-06-27 10:58:28 | INFO     | utils.logger:get_logger:96 | Logger initialized for: api.chat
+2026-06-27 10:58:28 | INFO     | utils.logger:get_logger:96 | Logger initialized for: __main__
+2026-06-27 10:58:28 | INFO     | utils.logger:get_logger:96 | Logger initialized for: backend.main
+2026-06-27 10:58:28 | INFO     | backend.main:lifespan:29 | Starting NeoGPT API server...
+2026-06-27 10:58:28 | INFO     | database.connection:initialize:63 | Initializing database connection
+2026-06-27 10:58:28 | INFO     | database.connection:initialize:84 | Database initialized successfully
+2026-06-27 10:58:28 | INFO     | backend.main:lifespan:32 | Database initialized
+2026-06-27 10:58:28 | INFO     | backend.main:lifespan:42 | Shutting down NeoGPT API server...
+2026-06-27 10:58:28 | INFO     | database.connection:close:92 | Database connection closed
+2026-06-27 10:59:00 | INFO     | utils.logger:get_logger:96 | Logger initialized for: api.chat
+2026-06-27 10:59:00 | INFO     | utils.logger:get_logger:96 | Logger initialized for: __main__
+2026-06-27 10:59:00 | INFO     | utils.logger:get_logger:96 | Logger initialized for: backend.main
+2026-06-27 10:59:00 | INFO     | backend.main:lifespan:29 | Starting NeoGPT API server...
+2026-06-27 10:59:00 | INFO     | database.connection:initialize:63 | Initializing database connection
+2026-06-27 10:59:00 | INFO     | database.connection:initialize:84 | Database initialized successfully
+2026-06-27 10:59:00 | INFO     | backend.main:lifespan:32 | Database initialized
+2026-06-27 10:59:18 | INFO     | search.engine:_init_providers:68 | Initialized search providers: ['google', 'duckduckgo', 'bing']
+2026-06-27 10:59:18 | INFO     | utils.logger:get_logger:96 | Logger initialized for: search.engine.SearchEngine
+2026-06-27 10:59:18 | INFO     | search.engine:search:171 | Search completed: 'What is JavaScript?' -> 3 results
+2026-06-27 10:59:21 | INFO     | utils.logger:get_logger:96 | Logger initialized for: embeddings.generator.EmbeddingGenerator
+2026-06-27 10:59:21 | INFO     | embeddings.generator:initialize:73 | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-06-27 10:59:22 | INFO     | embeddings.generator:initialize:84 | Embedding model loaded: sentence-transformers/all-MiniLM-L6-v2, dimension: 384, device: cpu
+2026-06-27 10:59:22 | INFO     | utils.logger:get_logger:96 | Logger initialized for: tokenizer.bpe_tokenizer.BPETokenizer
+2026-06-27 10:59:22 | INFO     | tokenizer.bpe_tokenizer:_init_encoder:120 | Initialized tiktoken encoder: cl100k_base
+2026-06-27 10:59:22 | INFO     | embeddings.vector_store:_init_index:83 | Initialized FAISS index: FlatIP, dimension=384
+2026-06-27 10:59:22 | WARNING  | embeddings.vector_store:load:390 | No saved index found at data/vectors/index
+2026-06-27 10:59:22 | WARNING  | api.chat:generate_response:98 | RAG retrieval failed: string indices must be integers, not 'str'
+2026-06-27 11:03:40 | INFO     | search.engine:search:171 | Search completed: 'What is Rust programming?' -> 0 results

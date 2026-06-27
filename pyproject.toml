@@ -1,0 +1,115 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neogpt"
+version = "1.0.0"
+description = "Google-Powered AI Assistant with RAG and GPT"
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+authors = [
+    {name = "NeoGPT Team", email = "team@neogpt.ai"}
+]
+keywords = ["ai", "gpt", "rag", "search", "assistant"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+dependencies = [
+    "fastapi>=0.109.0",
+    "uvicorn[standard]>=0.27.0",
+    "pydantic>=2.5.0",
+    "pydantic-settings>=2.1.0",
+    "sqlalchemy>=2.0.25",
+    "aiosqlite>=0.19.0",
+    "faiss-cpu>=1.7.4",
+    "sentence-transformers>=2.2.2",
+    "torch>=2.1.0",
+    "transformers>=4.36.0",
+    "httpx>=0.26.0",
+    "beautifulsoup4>=4.12.0",
+    "lxml>=5.0.0",
+    "playwright>=1.40.0",
+    "python-multipart>=0.0.6",
+    "websockets>=12.0",
+    "python-jose[cryptography]>=3.3.0",
+    "passlib[bcrypt]>=1.7.4",
+    "python-dotenv>=1.0.0",
+    "pyyaml>=6.0.1",
+    "loguru>=0.7.2",
+    "tiktoken>=0.5.2",
+    "numpy>=1.26.0",
+    "tenacity>=8.2.3",
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.23.0",
+    "pytest-cov>=4.1.0",
+    "httpx>=0.26.0",
+    "markdown>=3.5.0",
+    "bleach>=6.1.0",
+    "pdfplumber>=0.10.3",
+    "pillow>=10.2.0",
+    "python-docx>=1.1.0",
+    "gradio>=4.16.0",
+    "react>=18.2.0",
+    "react-dom>=18.2.0",
+    "next>=14.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.23.0",
+    "pytest-cov>=4.1.0",
+    "black>=23.0.0",
+    "isort>=5.13.0",
+    "mypy>=1.8.0",
+    "ruff>=0.1.0",
+]
+train = [
+    "tensorboard>=2.15.0",
+    "accelerate>=0.25.0",
+    "deepspeed>=0.12.0",
+]
+docker = [
+    "docker>=7.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/neogpt/neogpt"
+Documentation = "https://docs.neogpt.ai"
+Repository = "https://github.com/neogpt/neogpt"
+Issues = "https://github.com/neogpt/neogpt/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["neogpt*"]
+
+[tool.black]
+line-length = 100
+target-version = ["py312"]
+
+[tool.isort]
+profile = "black"
+line-length = 100
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+select = ["E", "F", "I", "N", "W", "UP"]
+
+[tool.mypy]
+python_version = "3.12"
+warn_return_any = true
+warn_unused_ignores = true
+disallow_untyped_defs = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"

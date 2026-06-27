@@ -1,0 +1,122 @@
+# NeoGPT Configuration
+
+app:
+  name: "NeoGPT"
+  version: "1.0.0"
+  debug: false
+  host: "0.0.0.0"
+  port: 8000
+  cors_origins:
+    - "http://localhost:3000"
+    - "http://localhost:8000"
+  workers: 1
+
+database:
+  type: "sqlite"
+  path: "./data/neogpt.db"
+  pool_size: 10
+  max_overflow: 20
+  echo: false
+
+vector_store:
+  type: "faiss"
+  dimension: 768
+  index_type: "FlatIP"
+  save_path: "./data/vectors"
+
+embeddings:
+  model_name: "sentence-transformers/all-MiniLM-L6-v2"
+  batch_size: 32
+  dimension: 384
+  cache_path: "./data/embeddings_cache"
+
+tokenizer:
+  type: "gpt2"
+  vocab_size: 50257
+  max_length: 2048
+  padding: "max_length"
+  truncation: true
+
+model:
+  name: "gpt2"
+  device: "cuda"
+  dtype: "float16"
+  max_length: 2048
+  temperature: 0.7
+  top_k: 50
+  top_p: 0.9
+  do_sample: true
+
+search:
+  provider: "duckduckgo"
+  api_key: "AIzaSyD4DBor3bHu2KYBrBts5Bc_hupLFGWAny0"
+  cse_id: "e70ed52166c284b4b"
+  num_results: 10
+  language: "en"
+  safe_search: true
+  fallback_providers:
+    - "duckduckgo"
+    - "bing"
+  cache_ttl: 3600
+
+scraper:
+  timeout: 30
+  max_retries: 3
+  retry_delay: 2
+  max_pages: 20
+  parallel_workers: 5
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  extract_images: false
+
+rag:
+  chunk_size: 512
+  chunk_overlap: 50
+  top_k: 5
+  rerank_top_k: 3
+  min_score: 0.5
+  max_context_length: 2048
+
+memory:
+  short_term_limit: 10
+  summary_max_length: 256
+  compression_threshold: 2048
+  user_preferences_ttl: 86400
+
+auth:
+  secret_key: "change-me-in-production"
+  algorithm: "HS256"
+  access_token_expire_minutes: 30
+  refresh_token_expire_days: 7
+
+rate_limit:
+  enabled: true
+  requests_per_minute: 60
+  burst_size: 10
+
+logging:
+  level: "INFO"
+  format: "<green>{time:YYYY-MM-DD HH:mm:ss}</green> | <level>{level: <8}</level> | <cyan>{name}</cyan>:<cyan>{function}</cyan>:<cyan>{line}</cyan> - <level>{message}</level>"
+  rotation: "500 MB"
+  retention: "7 days"
+  log_path: "./logs"
+
+cache:
+  type: "memory"
+  max_size: 1000
+  ttl: 3600
+
+personas:
+  default: "assistant"
+  available:
+    - id: "assistant"
+      name: "Assistant"
+      description: "Helpful AI assistant"
+      system_prompt: "You are a helpful, accurate, and friendly AI assistant."
+    - id: "coder"
+      name: "Code Assistant"
+      description: "Expert programmer"
+      system_prompt: "You are an expert programmer who helps with coding tasks."
+    - id: "researcher"
+      name: "Research Assistant"
+      description: "Research and analysis"
+      system_prompt: "You are a research assistant specializing in analysis and synthesis."

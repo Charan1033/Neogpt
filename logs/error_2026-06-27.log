@@ -1,0 +1,15 @@
+2026-06-27 09:54:13 | ERROR    | database.connection:health_check:179 | Database health check failed: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1')
+2026-06-27 09:54:19 | ERROR    | database.connection:health_check:179 | Database health check failed: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1')
+2026-06-27 09:55:00 | ERROR    | database.connection:health_check:179 | Database health check failed: name 'text' is not defined
+2026-06-27 09:55:47 | ERROR    | backend.main:global_exception_handler:101 | Unhandled exception: 1 validation error for MessageResponse
+metadata
+  Input should be a valid dictionary [type=dict_type, input_value=MetaData(), input_type=MetaData]
+    For further information visit https://errors.pydantic.dev/2.13/v/dict_type
+2026-06-27 10:10:53 | ERROR    | search.providers:search:157 | Google search failed: Client error '403 Forbidden' for url 'https://www.googleapis.com/customsearch/v1?key=AIzaSyDwb9NS1h7lSMLJ6Za4ebWbpE8Tya6uNOA&cx=e70ed52166c284b4b&q=latest+AI+news&num=5&hl=en&safe=active'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-27 10:21:20 | ERROR    | search.providers:search:231 | DuckDuckGo search failed: Redirect response '302 Moved Temporarily' for url 'https://duckduckgo.com/html/?q=latest+AI+news&kl=wt-wt&safe=on'
+Redirect location: 'https://html.duckduckgo.com/html/?q=latest+AI+news&kl=wt-wt&safe=on'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/302
+2026-06-27 10:53:48 | ERROR    | backend.main:global_exception_handler:101 | Unhandled exception: BaseRepository.get_by_id() missing 1 required positional argument: 'id'
+2026-06-27 10:54:08 | ERROR    | backend.main:global_exception_handler:101 | Unhandled exception: BaseRepository.get_by_id() missing 1 required positional argument: 'id'
+2026-06-27 10:54:13 | ERROR    | backend.main:global_exception_handler:101 | Unhandled exception: BaseRepository.get_by_id() missing 1 required positional argument: 'id'
