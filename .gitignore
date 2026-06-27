@@ -1,0 +1,36 @@
+# Dependencies
+frontend/node_modules/
+**/__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Build outputs
+.next/
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large files
+*.node
+*.so
+*.dylib
